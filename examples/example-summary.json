@@ -1,0 +1,24 @@
+{
+  "steps": 100,
+  "participation_ratio_t100": {
+    "quantum": 50.893026923726275,
+    "classical": 35.99999946105722
+  },
+  "msd_t100": {
+    "quantum": 22.12492831414534,
+    "classical": 24.3314175010426
+  },
+  "von_neumann_entropy_bits": {
+    "t10": 1.4772365431940047,
+    "t50": 1.5298498157215032,
+    "t100": 1.5666627087328129,
+    "max_log2_3": 1.584962500721156
+  },
+  "sector369_mass_t100": 0.35095636584043033,
+  "equilibrium_max_abs_residual_t_ge_20": 0.06332367292706209,
+  "spread_exponent_partition": {
+    "quantum": 1.8248812842377535,
+    "quantum_se": 0.03649497740640457,
+    "classical": 1.0000000000000004
+  }
+}

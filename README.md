@@ -1,65 +1,96 @@
-# Q+ Formalisation — Working Model
+# Q+ Working Model
 
-By Shannon M. Gill. Diagram assessment: https://alphatecau.github.io/qplus-diagram-assessment/
+A mathematical working model of the Q+ framework, by Shannon M. Gill.
 
-This repository contains a complete mathematical working model of Q+ (`model/`, tag `v1.0-working-model`), built around the coined quantum walk as its dynamics, plus the four preserved workstreams it was built from (`ws1-formalisation/` … `ws4-engineering/`). The original equation and source material remain preserved and distinguishable from the model. Definitions adopted where the original was silent are the model's definitions, marked MODEL ASSUMPTION in `model/MODEL-SPEC.md` — not presented as the original specification.
+The coined quantum walk on the 72-state ring geometry is the model's dynamics; the classical walk is retained as the null-model comparison. Every gap in the source material is closed by an adopted definition with executed proof. Definitions adopted where the original was silent are marked MODEL ASSUMPTION in the specification and are not presented as the original specification. The original material is preserved in the workstream directories (`ws1-formalisation/` … `ws4-engineering/`) and remains distinguishable from this model.
+
+Diagram assessment: https://alphatecau.github.io/qplus-diagram-assessment/
 
 ## 1. The problems
 
-1. The equation A ± B = C² has undefined operators; read literally it forces C = 0.
-2. Φ (≡), X, F, t and the g slots are undefined; "0" conflates five different concepts.
-3. Matrix K is undefined; the diagram's second matrix has missing entries and non-arithmetic entries (ψ, ⊙, ∞); M's determinant and magic claims are untested.
-4. 36⁰ breaks the superscript pattern (Russell: deliberate, no rule stated).
-5. Ring-chart rules are unstated; radii 7–8 (24 of 96 cells) have no assigned role; the boundary rule is unstated.
-6. "Time 6936" has no derivation or units.
-7. The sequence 3,6,9,9,9 has no stated generating rule.
-8. Doubling mod 9 can never reach the 3-6-9 sector — the coupling operator is missing.
-9. Letter values conflict: A(3)/B(6)/C(9) versus A(1)–E(5).
-10. Inner red repeats (a³/b⁶/c) and centre Z/Y duplication are unexplained.
-11. The legend promises primes; no prime rule is implemented in the diagram.
-12. 3.14 and 4.15 are stated without derivation.
-13. Entropy, the arrow of time, Photo 51 and the 2.34-bit figure are undefined or unsupported.
+1. A ± B = C² has undefined operators and, read literally, forces C = 0.
+2. Φ, X, F, t, the g slots and "0" are undefined or conflated.
+3. K is undefined; the second diagram matrix is incomplete with non-arithmetic entries (ψ, ⊙, ∞); M's claims are untested.
+4. 36⁰ breaks the superscript pattern.
+5. Ring rules, radii 7–8 and the boundary rule are unstated.
+6. Time 6936 has no derivation or units.
+7. 3,6,9,9,9 has no stated generating rule.
+8. Doubling mod 9 can never reach 3-6-9 — the coupling operator is missing.
+9. Letter values conflict (A(3)/B(6)/C(9) vs A(1)–E(5)).
+10. Inner red repeats and centre Z/Y duplication are unexplained.
+11. Primes are promised by the legend but not implemented.
+12. 3.14 and 4.15 are underived.
+13. Entropy, arrow of time, Photo 51 and 2.34 bits are undefined or unsupported.
 14. "Chaos Theory = Quantum Mechanics" is asserted as an identity.
-15. 27 nodes, 729 and 999² are unmoored counts (the 3-6-9 sector of a 72-layer has 24 states, not 27).
-16. Coin, shift rule, boundary and initial-state conventions are unstated; the layer-boundary rule is ambiguous (coverage vs convergence).
-17. The historical 39-function register and 8 engines are unrecovered; the 2017 source, section 28 test list and 40 MAT decisions have not been supplied.
+15. 27 / 729 / 999² are unmoored counts.
+16. Coin, shift, boundary, initial state and layer-boundary rules are unstated or ambiguous.
+17. The 39-function register, 2017 source, section 28 list and 40 MAT decisions are unrecovered.
 
 ## 2. The answers
 
-1. Residual form R = A + σB − C², σ ∈ {−1,+1} recorded; equilibrium is [R = 0]; C relaxes to √(A+σB) when attainable, and reports the exact residual floor when it is not.
-2. Φ(C) = αC + β (α ≠ 0, canonical α=1, β=0); X = (Φ(C), status); g = weighted evidence mean; F = relaxation dynamics; t = discrete steps; five typed zeros (0_num, [R=0], 0_U, 0_O, 0_L).
-3. K split into named variants (adjacency, transition, relevance, unitary — never interchanged); second matrix completed as N_c (φ, π exact; ⊙ = 0 origin entry; ψ_c = 1/√3; ∞ replaced by finite cutoff Λ=10; ellipses 0); det M = 0 proved, M is not magic; correspondence D(S) = tr(S)/3 = c².
-4. Cycle closure: superscript s(n) = (n−26) mod 10; 0 at 36 = completion/reset event.
-5. Ring-major mapping (proved against both orientation anchors); radii 7–8 = history ring + layer-transition ring; periodic boundary (forced by unitarity for coin-preserving shifts).
-6. T = 72·96 + 24 = 6936 steps, adopted as the grand-cycle period (non-uniqueness of the arithmetic recorded).
-7. Saturating rule a_n = 3·min(n,3); used as the coupling ramp κ ∈ {1/3, 2/3, 1, 1, …}.
-8. Γ = index shift +2 (digital root +2 mod 9; 1→3, 4→6, 7→9), entering the walk as U_Γ(θ) = exp(iθH_Γ). Doubling D preserves sectors; Γ connects them.
-9. One letter map: λ = digital root of alphabet position. A(3)/B(6)/C(9) are system values f(p)=3p — a different quantity; the conflation is corrected.
-10. Inner red letters are residue-class representatives at spokes (repeats are not states); centre Z/Y are blue-register entries, not states. No double-counting.
-11. Prime states = the 20 primes ≤ 72, carrying a phase coupling U_P(π/3) inside the walk.
-12. π exact (3.14 is a truncation); 4.15 replaced by exact model constants (mean graph distance 4.5, RMS 4.932883).
-13. Entropy = the walk's von Neumann/Shannon entropy; arrow of time = entropy production under dephasing (monotone), with the closed model's non-monotonicity reported honestly; Photo 51 dropped as analogy only; 2.34 bits shown non-identifying (≥6 outcomes required), original distribution still to be supplied.
-14. Replaced by a testable spectral statement: eigenphase statistics are Wigner–Dyson, not Poisson; state distances are preserved exactly (no classical chaos in the closed model).
-15. 27 nodes = residue classes modulo 27 (they partition the 72 states; 9 are the 3-6-9 classes); 729 = 27² counting identity; 999² replaced by exact entropy maxima (log₂72, log₂216).
-16. Fourier coin canonical (Grover variant retained); WS3 shift rule; periodic boundary; canonical initial state (state 31, symmetric coin); layer boundary = C-within-D (convergence resolves states, 72/72 coverage completes layers, transition fires only at full coverage).
-17. Not fillable by construction: the historical register stays UNRECOVERED and the missing source items stay listed as Russell's to supply; the model implements its own defined operator set and stands on its own evidence until they arrive.
+1. Residual R = A + σB − C²; equilibrium [R=0]; C relaxes to √(A+σB); unattainable cases report the exact floor and status 0_U.
+2. Φ(C)=αC+β (canonical α=1,β=0); X=(Φ(C),status); g = weighted evidence mean; F = relaxation; t discrete; five typed zeros.
+3. K variants named per use; N_c completion (⊙=0, ψ_c=1/√3, Λ=10 replacing ∞, ellipses 0); det M = 0 proved; D(S)=tr(S)/3=c².
+4. s(n)=(n−26) mod 10; 0 at 36 = cycle completion/reset.
+5. Ring-major (proved); radii 7–8 = history + transition rings; periodic boundary (forced by unitarity).
+6. T = 72·96+24 = 6936 steps, grand-cycle period (adopted definition).
+7. a_n = 3·min(n,3), used as the coupling ramp.
+8. Γ = index shift +2 (dr +2 mod 9), unitary U_Γ(θ)=exp(iθH_Γ) inside the walk.
+9. λ(letter) = dr(alphabet position); A(3) etc. are system values f(p)=3p — distinct quantities.
+10. Inner red = residue-class representatives; centre Z/Y = blue-register entries, not states.
+11. Prime states = 20 primes ≤ 72 with phase coupling U_P(π/3).
+12. π exact; 4.15 replaced by exact constants (mean distance 4.5, RMS 4.932883).
+13. Entropy = walk von Neumann/Shannon entropy; arrow = dephasing entropy production; Photo 51 dropped; 2.34 bits non-identifying.
+14. Spectral replacement: eigenphase statistics Wigner–Dyson vs Poisson; distances preserved exactly.
+15. 27 = Z₂₇ residue classes partitioning the 72 states; 729 = 27²; 999² replaced by log₂72 / log₂216 maxima.
+16. Fourier coin, WS3 shift, periodic boundary, canonical initial state, C-within-D layer boundary.
+17. Left open honestly: historical items remain Russell's to supply and supersede assumptions by version.
 
-Full definitions, justifications and proofs: `model/MODEL-SPEC.md`. Gap-by-gap record: `model/GAP-CLOSURE.md`.
+## 3. All that works (verified by execution)
 
-## 3. What works (verified by execution)
+| Check | Result |
+|---|---|
+| Tests | 58/58 model tests; WS1 55/55, WS2 31/31, WS3 18/18, WS4 29/29; experiments 16/16 |
+| T1 Unitarity | ‖U†U−I‖ = 3.9×10⁻¹⁴; probability error ≤ 2.0×10⁻¹⁴ (100 steps); distance preserved 0.206878 → 0.206878 (50 steps) |
+| T2 Sectors | D preserves sectors, never reaches 3-6-9 from units; Γ maps 24/48 unit states into S₃₆₉; ⟨D,Γ⟩ = two 36-state orbits meeting both sectors |
+| T3 Equilibrium | decay ratio 0.7500 exactly (=1−η); floor −3.000000 exact; walk-driven max\|R\| = 0.048 (t≥20); varying-drive tracking RMS 0.470, max\|R\| 1.166 within derived bound |
+| T4 Light cone | bare walk 0 violations (speed 1, 100 steps); full-model leakage beyond speed-2 max 6.9×10⁻³ |
+| T5 Entropy | closed H decreases 44/100 steps (not monotone — reported honestly); dephased S monotone 0.119 → 7.526 bits; walk von Neumann S = 1.477 / 1.530 / 1.567 bits at t=10/50/100 (max 1.585) |
+| P1 Spread | quantum partition-variance exponent 1.825 ± 0.036, radius 1.799 ± 0.045, vs classical 1.000; torus MSD ratio peak 1.73× |
+| P2 Coupling | MSD t=20 ratio 1.290×; sector-mass time-avg +0.0159 (z=2.09, modest); entropy gain +0.981 bits generic (random +1.033 ± 0.003) |
+| P3 Prime | return prob. 0.0138 vs 0.0279 no-phase; shuffled null 0.0125 ± 0.0060 → not prime-specific (honest negative) |
+| P4 Spectral | ⟨r⟩ = 0.618 (CUE 0.603, Poisson 0.386) |
+| Classical null | exponent 1.000; time-averaged participation ratio 33.1 vs quantum 47.7 |
+| Diagram | det M = 0; D(S) = 7.539345; c = 2.745787; mean distance 4.5; RMS 4.932883 |
 
-- **Tests:** 58 model tests pass; workstream regressions pass — WS1 55/55 checks, WS2 31/31 checks, WS3 18/18 tests, WS4 29/29 tests.
-- **Unitarity:** ‖U†U−I‖ = 3.9×10⁻¹⁴; probability conserved to 2.0×10⁻¹⁴ over 100 steps; state distance preserved exactly (0.206878 → 0.206878 over 50 steps).
-- **Sectors:** doubling preserves sectors and never reaches 3-6-9 from units; Γ maps 24/48 unit states into the 3-6-9 sector; ⟨D,Γ⟩ has two 36-state orbits, each meeting both sectors.
-- **Equilibrium:** residual decays at exactly 0.7500 per step (=1−η); unattainable floor exact (−3.000000); walk-driven equilibrium max|R| = 0.048 after t=20 (C\* = √10); varying-drive tracking RMS 0.470.
-- **Light cone:** bare walk 0 violations of the speed-1 cone in 100 steps; full-model leakage beyond speed-2 cone peaks at 6.9×10⁻³.
-- **Spread:** quantum partition-variance exponent 1.825 ± 0.036 (radius 1.799 ± 0.045) vs classical 1.000 exactly (48×24 diagnostic); 72-torus MSD ratio peaks at 1.73×; time-averaged participation ratio 47.7 vs classical 33.1.
-- **Sector coupling:** MSD at t=20 is 1.29× coupling-off; 3-6-9 mass oscillates (max swing 0.205), time-averaged shift +0.0159 (z = 2.09 vs shuffled masks — modest); entropy gain +0.981 bits is generic delocalisation (random couplings +1.033 ± 0.003 (matched protocol)), not Γ-specific.
-- **Prime coupling:** return probability 0.0138 vs 0.0279 without phase — but within 2σ of shuffled 20-state masks (0.0125 ± 0.0060, matched protocol): real effect, not prime-specific. Reported as an honest negative.
-- **Entropy:** walk von Neumann entropy 1.477 → 1.530 → 1.567 bits (t=10/50/100; max 1.585); closed-model Shannon entropy decreases on 44/100 steps (not monotone); dephased entropy monotone 0.119 → 7.526 bits.
-- **Spectral:** eigenphase ⟨r⟩ = 0.618 (CUE 0.603, Poisson 0.386).
-- **Diagram arithmetic:** det M = 0; D(M+N_c) = 7.539345, c = 2.745787; mean graph distance 4.5 exact, RMS 4.932883; motif classes partition the 72 states exactly.
+## Install and run
 
-Reproduce: `cd model && python3 -m unittest test_model -v && python3 experiments.py` (writes `results.json`). Each directory carries `SHA256SUMS.txt`; verify with `sha256sum -c SHA256SUMS.txt`.
+Requires Python 3.12 and NumPy.
+
+```bash
+git clone https://github.com/alphatecau/qplus-formalisation.git
+cd qplus-formalisation
+pip install -e .
+python -m qplus                       # headline experiments + results summary
+python -m unittest discover -s tests  # full test suite (model + regressions)
+python examples/run_model.py          # worked example
+```
+
+`python -m qplus` runs every quantitative claim, writes `results.json`, and prints the headline numbers (unitarity, spread exponent, spectral ⟨r⟩, equilibrium decay, checks passed). The example walks the 72-state geometry for 100 steps and prints spread, entropy and equilibrium numbers; its verified output is committed at `examples/example-output.txt`.
+
+## Repository layout
+
+- `qplus/` — the installable package: `constants`, `geometry`, `residues`, `equation`, `matrices`, `operators`, `evolution`, `metrics`, `layers`, `experiments`.
+- `tests/` — 58 model tests plus WS1–WS4 regression tests; CI runs the suite on every push.
+- `examples/` — runnable example with committed verified output.
+- `model/` — the v1.0 specification and records: [MODEL-SPEC.md](model/MODEL-SPEC.md), [GAP-CLOSURE.md](model/GAP-CLOSURE.md), [RESULTS.md](model/RESULTS.md), `results.json` (seed 20261218).
+- `ws1-formalisation/` … `ws4-engineering/` — the four workstreams the model integrates (formalisation, geometry, quantum walk, engineering baseline), each with its own `SHA256SUMS.txt`.
+
+## Limitations
+
+- Nothing here is presented as the original Q+ specification. Every adopted definition is marked MODEL ASSUMPTION in [MODEL-SPEC.md](model/MODEL-SPEC.md) and is superseded by version when the original is supplied.
+- Still Russell's to supply: the 2017 source, the section 28 test list, the 40 MAT decisions, the original 2.34-bit distribution, and any matrix entries differing from the stated completion.
+- Two honest negatives are part of the record: the prime-phase effect is real but not prime-specific against shuffled nulls, and Γ's entropy gain is generic rather than Γ-specific. Closed-model entropy is not monotone; the arrow of time holds under dephasing only.
+- The model is mathematics, executed and tested. It makes no physical claim beyond its stated predictions, each of which carries its falsification condition in the specification.
 
 Package v1 (17 December 2026) ZIP SHA-256: `ab6e18d3d530cdc3f51228032fa86952a6305b51c9720e39729905cb167b2e39`

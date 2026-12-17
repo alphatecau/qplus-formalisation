@@ -1,0 +1,8 @@
+Q+ Working Model — example run (72-state geometry, 100 steps)
+  Participation ratio t=100 : quantum 50.89 | classical 36.00
+  MSD t=100                 : quantum 22.125 | classical 24.331
+  von Neumann entropy       : t10 1.477 | t50 1.530 | t100 1.567 bits (max 1.585)
+  3-6-9 sector mass t=100   : 0.3510
+  Equilibrium max |R| (t>=20): 0.0633
+  Spread exponent           : quantum 1.825 +- 0.036 | classical 1.000
+  Wrote example-summary.json

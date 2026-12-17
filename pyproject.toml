@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qplus-model"
+version = "1.1.0"
+description = "Q+ Working Model: a mathematical working model of the Q+ framework, built around a coined quantum walk on the 72-state ring geometry."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy"]
+authors = [{ name = "Shannon M. Gill" }]
+
+[project.scripts]
+qplus = "qplus.experiments:main"
+
+[tool.setuptools]
+packages = ["qplus"]
