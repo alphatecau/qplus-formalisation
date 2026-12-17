@@ -1,0 +1,57 @@
+[PASS] literal reading: C=3 gives C^2=9, not 0
+[PASS] literal reading: only C=0 satisfies C^2=0 (sampled)
+[PASS] residual example 3+6-3^2 = 0
+[PASS] residual sigma=-1 example 12-3-9 = 0
+[PASS] residual non-equilibrium 3+6-2^2 = 5
+[PASS] Phi1(3) = 7 with alpha=2, beta=1
+[PASS] Phi1 inverse round trip: Phi1^-1(7) = 3
+[PASS] Phi1 round trip holds for sampled values
+[PASS] Phi2 many-to-one: 3^2 == (-3)^2 == 9
+[PASS] g unequal weights: (3*10+1*4)/4 = 8.5
+[PASS] g equal weights: (10+4)/2 = 7
+[PASS] g scale invariance: weights x5 unchanged
+[PASS] g refusal: zero total weight returns None
+[PASS] g bounded by min/max of inputs (sampled)
+[PASS] consistency: Phi1(3) == g(10,1,4,1) == 7
+[PASS] F(3,6,+1) = 3
+[PASS] F result satisfies residual: R(3,6,3) = 0
+[PASS] F with s=-1 gives -3, residual still 0
+[PASS] Phi distinguishes root sign: Phi1(-3) = -5
+[PASS] F domain refusal: A-B = -3 < 0 returns None
+[PASS] typed zeros are distinct symbols
+[PASS] E_A projection: 6 x 0.5 = 3
+[PASS] E_B projection: 8 x 0.75 = 6
+[PASS] projection many-to-one: 6x0.5 == 3x1.0
+[PASS] p(1..9) = 1,2,3,1,2,3,1,2,3
+[PASS] f(1..9) = 3,6,9,3,6,9,3,6,9
+[PASS] sequence period 3 over n=1..30
+[PASS] K entry count 72x72 = 5184
+[PASS] K_tr all entries >= 0
+[PASS] K_tr every row sums to 1
+[PASS] cyclic shift P satisfies P^T P = I_72
+[PASS] Hadamard H satisfies H^T H = I_2
+[PASS] Hadamard H is not stochastic (negative entry)
+[PASS] D(E(2.5)) = 2.5 for n=3 (trace 7.5)
+[PASS] D(E(x)) = x for sampled x and n
+[PASS] D([[1,5],[0,3]]) = 2
+[PASS] E(D(M)) != M counterexample
+[PASS] D many-to-one: traceless addition leaves D unchanged
+[PASS] phi = (1+sqrt(5))/2 approx 1.618034
+[PASS] pi approx 3.141593
+[PASS] Row1 - 3*Row3 = 0 vector
+[PASS] det M = 0 for 1000 seeded random integer (x,y,z)
+[PASS] M.v = 0 for null vector v=(2x-3z,3y-x,z-2y), 1000 trials
+[PASS] det M = 0 exactly for 200 seeded rational (x,y,z)
+[PASS] tr(S) = 21 + phi approx 22.618034
+[PASS] D(S) approx 7.539345
+[PASS] c = sqrt(D(S)) approx 2.746
+[PASS] a + b = c^2 with b=6 gives a approx 1.539345
+[PASS] equilibrium: D(S) - c^2 = 0
+[PASS] 0 * |sigma| = 0 for sigma in {-1,+1}
+[PASS] full chain: A=3, B=6, C=3
+[PASS] full chain: equilibrium R = 0
+[PASS] full chain: X_num = 7 and G = 7, consistency holds
+[PASS] full chain failure mode: sigma=-1 gives 0_U (F None)
+[PASS] full chain failure mode: C=2 gives residual 5, Phi(2)=5
+
+ALL CHECKS PASSED: 55 checks, 0 failures

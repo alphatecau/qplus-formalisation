@@ -1,0 +1,7 @@
+Qiskit Aer cross-check — Qplus-Quantum-Walk-Results-v1
+================================================================
+steps= 10: max |statevector diff| = 6.206e-17; max |distribution diff| = 2.776e-17; leakage = 0.000e+00; pass = True
+steps=100: max |statevector diff| = 2.429e-16; max |distribution diff| = 5.551e-17; leakage = 0.000e+00; pass = True
+
+Wrote qiskit-crosscheck.json
+Qiskit Aer cross-check: PASS

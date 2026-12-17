@@ -1,0 +1,23 @@
+test_classical_conserves_probability (test_quantum_walk.TestClassical.test_classical_conserves_probability) ... ok
+test_classical_first_step (test_quantum_walk.TestClassical.test_classical_first_step) ... ok
+test_transition_rows_sum_to_one (test_quantum_walk.TestClassical.test_transition_rows_sum_to_one) ... ok
+test_fourier_coin_phases (test_quantum_walk.TestCoins.test_fourier_coin_phases) ... ok
+test_fourier_coin_unitary (test_quantum_walk.TestCoins.test_fourier_coin_unitary) ... ok
+test_grover_coin_unitary (test_quantum_walk.TestCoins.test_grover_coin_unitary) ... ok
+test_U_unitary_both_coins (test_quantum_walk.TestEvolution.test_U_unitary_both_coins) ... ok
+test_dense_U_matches_step_application (test_quantum_walk.TestEvolution.test_dense_U_matches_step_application) ... ok
+test_initial_distribution_localised (test_quantum_walk.TestEvolution.test_initial_distribution_localised) ... ok
+test_probability_conservation_50_steps (test_quantum_walk.TestEvolution.test_probability_conservation_50_steps) ... ok
+test_fit_exponent_recovers_power_law (test_quantum_walk.TestMetrics.test_fit_exponent_recovers_power_law) ... ok
+test_graph_distance (test_quantum_walk.TestMetrics.test_graph_distance) ... ok
+test_participation_ratio_bounds (test_quantum_walk.TestMetrics.test_participation_ratio_bounds) ... ok
+test_deterministic_reproducibility (test_quantum_walk.TestReproducibility.test_deterministic_reproducibility) ... ok
+test_seed_recorded (test_quantum_walk.TestReproducibility.test_seed_recorded) ... ok
+test_geometry_ring_major (test_quantum_walk.TestShift.test_geometry_ring_major) ... ok
+test_shift_is_permutation (test_quantum_walk.TestShift.test_shift_is_permutation) ... ok
+test_shift_moves (test_quantum_walk.TestShift.test_shift_moves) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.198s
+
+OK

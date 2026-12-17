@@ -1,0 +1,43 @@
+Qplus-Quantum-Walk-Results-v1 — reference run
+================================================================
+Hilbert space: C^72 (x) C^3, dim 216; start state 31 (radius 3, partition 7); steps 100; seed 20261217
+
+[check] shift is a permutation of 216 basis states: True
+[check] fourier coin: ||C^dag C - I||_F = 3.964e-16; ||U^dag U - I||_F = 3.520e-15; worst norm deviation (20 random vectors) = 4.441e-16
+[check] grover coin: ||C^dag C - I||_F = 1.360e-16; ||U^dag U - I||_F = 1.154e-15; worst norm deviation (20 random vectors) = 4.441e-16
+[check] dense U vs step application, 10 steps: ||difference|| = 0.000e+00
+[check] fourier_symmetric: max probability-conservation error over 100 steps = 2.287e-14
+[check] fourier_localised_coin: max probability-conservation error over 100 steps = 2.309e-14
+[check] grover_symmetric: max probability-conservation error over 100 steps = 1.310e-14
+[check] classical transition rows sum to 1: max error 0.000e+00
+
+Uniform-distribution MSD (saturation reference): 24.3333
+Pre-saturation fit window: t = 1..5 (quantum MSD <= 50% of uniform MSD)
+fourier_symmetric        exponent (t=1..5): 1.502 +/- 0.057 (R^2=0.9957); t=1..10: 1.517; t=1..20: 1.035; plateau MSD: 22.214
+fourier_localised_coin   exponent (t=1..5): 1.501 +/- 0.037 (R^2=0.9981); t=1..10: 1.463; t=1..20: 1.008; plateau MSD: 22.006
+grover_symmetric         exponent (t=1..5): 1.172 +/- 0.268 (R^2=0.8641); t=1..10: 1.262; t=1..20: 0.956; plateau MSD: 22.283
+classical                exponent (t=1..5): 1.477 +/- 0.044 (R^2=0.9973); t=1..10: 1.271; t=1..20: 0.887; plateau MSD: 24.328
+
+Return probability P(start) and participation ratio:
+ step      fourier_symmetric fourier_localised_coin       grover_symmetric              classical
+    0     1.0000/     1.00      1.0000/     1.00      1.0000/     1.00      1.0000/     1.00 
+    1     0.0000/     1.00      0.0000/     3.00      0.0000/     3.00      0.0000/     3.00 
+    2     0.3333/     3.00      0.2222/     5.40      0.2963/     3.74      0.2222/     5.40 
+    3     0.0000/     5.40      0.0000/     6.94      0.0000/     1.59      0.0000/     7.84 
+    5     0.0000/     8.93      0.0000/    11.65      0.0000/     4.70      0.0000/    12.69 
+   10     0.0530/    19.68      0.0530/    19.82      0.0141/    13.57      0.0256/    23.77 
+   20     0.0458/    23.55      0.0451/    25.49      0.1043/    20.53      0.0410/    33.93 
+   50     0.0625/    27.03      0.0572/    25.89      0.0495/    22.07      0.0282/    35.99 
+  100     0.0404/    20.91      0.0505/    23.07      0.0484/    13.39      0.0278/    36.00 
+(each cell: return probability / participation ratio)
+
+Probability by radius (fourier_symmetric):
+  t=  0: r1:0.000 r2:0.000 r3:1.000 r4:0.000 r5:0.000 r6:0.000
+  t=  5: r1:0.012 r2:0.000 r3:0.272 r4:0.469 r5:0.148 r6:0.099
+  t= 10: r1:0.094 r2:0.068 r3:0.212 r4:0.253 r5:0.259 r6:0.113
+  t= 20: r1:0.198 r2:0.105 r3:0.189 r4:0.187 r5:0.142 r6:0.180
+  t= 50: r1:0.107 r2:0.148 r3:0.220 r4:0.202 r5:0.207 r6:0.115
+  t=100: r1:0.145 r2:0.113 r3:0.216 r4:0.116 r5:0.224 r6:0.186
+
+Wrote results.json and distributions.npz
+All asserted checks passed.

@@ -1,0 +1,37 @@
+Collecting qiskit
+  Using cached qiskit-2.6.3-cp310-abi3-manylinux_2_28_x86_64.whl.metadata (14 kB)
+Collecting qiskit-aer
+  Using cached qiskit_aer-0.18.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.7 kB)
+Collecting numpy<3,>=2.0 (from qiskit)
+  Using cached numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scipy>=1.14 (from qiskit)
+  Using cached scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting rustworkx>=0.15.0 (from qiskit)
+  Using cached rustworkx-0.18.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (10 kB)
+Collecting dill>=0.3 (from qiskit)
+  Using cached dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+Collecting stevedore>=3.0.0 (from qiskit)
+  Using cached stevedore-5.10.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting typing-extensions (from qiskit)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting psutil>=5 (from qiskit-aer)
+  Using cached psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+Collecting python-dateutil>=2.8.0 (from qiskit-aer)
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from python-dateutil>=2.8.0->qiskit-aer)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Using cached qiskit-2.6.3-cp310-abi3-manylinux_2_28_x86_64.whl (10.1 MB)
+Using cached numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+Using cached qiskit_aer-0.18.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (14.2 MB)
+Using cached dill-0.4.1-py3-none-any.whl (120 kB)
+Using cached psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached rustworkx-0.18.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.4 MB)
+Using cached scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+Using cached stevedore-5.10.0-py3-none-any.whl (56 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, typing-extensions, stevedore, psutil, numpy, dill, scipy, rustworkx, python-dateutil, qiskit, qiskit-aer
+
+Successfully installed dill-0.4.1 numpy-2.5.5 psutil-7.2.2 python-dateutil-4.0.0 qiskit-2.6.3 qiskit-aer-0.18.4 rustworkx-0.18.1 scipy-1.18.1 stevedore-5.10.0 typing-extensions-4.16.0 tzdata-2026.6
+exit=0

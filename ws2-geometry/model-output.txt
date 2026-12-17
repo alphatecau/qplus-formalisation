@@ -1,0 +1,58 @@
+Qplus-Geometry-Model-v1 — consistency report
+============================================================
+[PASS] ring-major is a bijection onto 6 radii x 12 partitions
+[PASS] sector-major is a bijection onto 6 radii x 12 partitions
+[PASS] ring-major satisfies confirmed orientation (s=1 east, s=10 north) — s=1 spoke 1 angle 0, s=10 spoke 10 angle 90
+[PASS] sector-major fails confirmed orientation at s=10 — s=10 spoke 2 angle 330 (the 4 o'clock spoke, 120 deg clockwise from north)
+[PASS] partition labels are clock numbers (spoke1->3, spoke10->12)
+[PASS] state 17: ring-major (r=2,p=5), sector-major (r=5,p=3) as in Aegis Q28
+[PASS] diagram green annuli match ring-major exactly
+[PASS] 96-cell grid: 12 x 8 = 96
+[PASS] 72 active cells on radii 1-6
+[PASS] 24 reserved cells on radii 7-8
+[PASS] active cells are exactly the ring-major image
+[PASS] global ID N=72(L-1)+s round-trips for layers 1..10
+[PASS] layer ranges: L1 1-72, L2 73-144, L3 145-216
+[PASS] radius 7 candidate (append-only history) is consistent with layer rules
+[PASS] radius 8 candidate (transition on completion only) is consistent
+[PASS] radii 7-8 hold no states; 72-per-layer invariant preserved
+[PASS] carry-forward of pending states is consistent with completion rule
+[NOTE] radii 7-8 alternatives — connection-metadata ring and boundary-condition ring also preserve the 72-state invariant; they differ in what Workstream 3's walk would use them for. Costed in geometry-report.md.
+[PASS] 20 primes in 1..72 — [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71]
+[PASS] all primes > 3 fall in sectors {1,5,7,11} under ring-major (mod-12 wheel) — [1, 5, 7, 11]
+[PASS] primes 2 and 3 sit in sectors 2 and 3 (the mod-6 exceptions)
+[PASS] blue spoke-number/letter system decodes exactly (16 sampled marks)
+[PASS] blue set 1..36 is not the prime set (composites present, e.g. 4, 6, 8, 9)
+[NOTE] prime marking in diagram — No visual distinction marks prime states among the green 1..72, and the blue 1..36 spoke system is not a prime marking. The label 'Primes' has no implemented rule in the artefact as drawn. Candidate rule proposed: mark the 20 primes <= 72; under ring-major they occupy sectors {1,5,7,11} plus 2 and 3.
+[NOTE] inner lowercase letters — Inner spoke positions carry lowercase letters with black superscripts in {3,6,9} and blue 3/6/9 at some positions. The outer blue/letter system decodes exactly; the inner letter system does not decode uniquely from the image alone and is recorded as undecided.
+[PASS] 6936 = 2^3 x 3 x 17^2
+[PASS] 6936 digit sum = 24, digital root 6
+[PASS] candidate: 6936 = 72 x 96 + 24 (states x cells + reserved cells)
+[PASS] 6936 has many small architectural representations (not unique) — 11160 representations in the searched box
+[NOTE] 6936 verdict — 72x96+24 is the closest architectural candidate, but the representation is not unique and no derivation from the Time triangle's vertices is stated. Classified undefined pending Russell's adjudication.
+[PASS] at least two distinct rules generate 3,6,9,9,9 (underdetermined) — saturating multiples of 3: 3*min(n,3); digital roots of 3,6,9,18,27
+[PASS] plain multiples-of-3 digital-root cycle does NOT generate it
+[NOTE] 3,6,9,9,9 verdict — Closest simple rule: a_n = 3*min(n,3) (saturating multiples of 3). Not unique across five terms; needs Russell's confirmation.
+[PASS] discrete boundary: fires on full status coverage, carries pending
+[PASS] discrete boundary: does not fire at 71/72 coverage
+[PASS] continuous boundary: x_t=2^-t reaches eps=1e-6 in 20 steps — steps=20
+[NOTE] boundary variants — Variant D needs no metric and matches the author-defined rules. Variant C additionally requires an embedding of states into a metric space and a tolerance; neither is currently defined. The two variants are not equivalent: D is a coverage condition, C is a convergence condition.
+============================================================
+31 asserted checks passed, 6 notes recorded.
+
+Mapping table (s, ring-major (r,p), sector-major (r,p), angle deg):
+  s= 1  ring(1, 1)  sector(1, 1)  ring-angle=  0  sector-angle=  0
+  s= 2  ring(1, 2)  sector(2, 1)  ring-angle=330  sector-angle=  0
+  s= 3  ring(1, 3)  sector(3, 1)  ring-angle=300  sector-angle=  0
+  s=10  ring(1, 10)  sector(4, 2)  ring-angle= 90  sector-angle=330
+  s=12  ring(1, 12)  sector(6, 2)  ring-angle= 30  sector-angle=330
+  s=13  ring(2, 1)  sector(1, 3)  ring-angle=  0  sector-angle=300
+  s=17  ring(2, 5)  sector(5, 3)  ring-angle=240  sector-angle=300
+  s=25  ring(3, 1)  sector(1, 5)  ring-angle=  0  sector-angle=240
+  s=36  ring(3, 12)  sector(6, 6)  ring-angle= 30  sector-angle=210
+  s=72  ring(6, 12)  sector(6, 12)  ring-angle= 30  sector-angle= 30
+
+Primes <= 72 (20): [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71]
+Prime sectors (primes > 3): [1, 5, 7, 11]
+6936 factorisation: {2: 3, 3: 1, 17: 2}; representations in search box: 11160
+3,6,9,9,9 fitting rules: ['saturating multiples of 3: 3*min(n,3)', 'digital roots of 3,6,9,18,27']

@@ -1,0 +1,20 @@
+{
+  "tolerance": 1e-12,
+  "coin_unitarity_max_entry_error": 2.220446049250313e-16,
+  "shift_is_permutation": true,
+  "distribution_checks": {
+    "step_10": {
+      "max_difference": 1.3877787807814457e-17,
+      "pass": true
+    },
+    "step_50": {
+      "max_difference": 1.3877787807814457e-17,
+      "pass": true
+    },
+    "step_100": {
+      "max_difference": 1.3877787807814457e-17,
+      "pass": true
+    }
+  },
+  "overall_pass": true
+}

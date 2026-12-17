@@ -1,0 +1,6 @@
+Linux htch-runtime 7.0.0-57-generic #1 SMP PREEMPT_DYNAMIC Thu Dec 10 21:12:44 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Python 3.12.3
+/home/hatch/workspace/qplus-gapfill/ws4-engineering/baseline-run-001/.venv/bin/python
+Package Version
+------- -------
+pip     24.0

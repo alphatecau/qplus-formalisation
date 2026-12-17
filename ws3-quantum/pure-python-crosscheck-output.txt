@@ -1,0 +1,10 @@
+Pure-Python cross-check — Qplus-Quantum-Walk-Results-v1
+================================================================
+coin unitarity: max |C^dag C - I| entry = 2.220e-16
+shift is a permutation: True
+step  10: max |distribution diff| vs NumPy reference = 1.388e-17; pass = True
+step  50: max |distribution diff| vs NumPy reference = 1.388e-17; pass = True
+step 100: max |distribution diff| vs NumPy reference = 1.388e-17; pass = True
+
+Wrote pure-python-crosscheck.json
+Pure-Python cross-check: PASS

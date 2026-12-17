@@ -1,0 +1,18 @@
+{
+  "tolerance": 1e-08,
+  "checks": {
+    "steps_10": {
+      "max_statevector_difference": 6.206335383118183e-17,
+      "max_distribution_difference": 2.7755575615628914e-17,
+      "leakage_into_unused_subspace": 0.0,
+      "pass": true
+    },
+    "steps_100": {
+      "max_statevector_difference": 2.428860671364488e-16,
+      "max_distribution_difference": 5.551115123125783e-17,
+      "leakage_into_unused_subspace": 0.0,
+      "pass": true
+    }
+  },
+  "overall_pass": true
+}

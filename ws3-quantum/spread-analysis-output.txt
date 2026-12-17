@@ -1,0 +1,63 @@
+MSD (mean squared graph distance from start), 72-state torus
+   t    quantum  classical  ratio q/c
+   0     0.0000     0.0000        nan
+   1     1.0000     1.0000     1.0000
+   2     2.6667     3.1111     0.8571
+   3     4.5556     5.4444     0.8367
+   4     7.7037     8.1481     0.9455
+   5    11.5679    10.7449     1.0766
+   6    15.3580    13.2016     1.1633
+   7    19.3594    15.1564     1.2773
+   8    23.4092    16.7493     1.3976
+   9    26.9497    17.7426     1.5189
+  10    28.6562    18.4063     1.5569
+  11    30.0304    18.6321     1.6118
+  12    30.3890    18.7136     1.6239
+  13    29.2476    18.5996     1.5725
+  14    28.5002    18.5384     1.5374
+  15    26.2855    18.4716     1.4230
+  16    24.1551    18.5711     1.3007
+  17    23.5083    18.7462     1.2540
+  18    22.0198    19.0959     1.1531
+  19    20.3473    19.5060     1.0431
+  20    20.0458    20.0279     1.0009
+
+Exponent fits log(MSD) vs log(t), several windows:
+  t=1.. 5: quantum 1.502 +/- 0.057 (R^2=0.9957);  classical 1.477 +/- 0.044 (R^2=0.9973)
+  t=2.. 6: quantum 1.624 +/- 0.064 (R^2=0.9954);  classical 1.326 +/- 0.029 (R^2=0.9986)
+  t=2.. 8: quantum 1.611 +/- 0.037 (R^2=0.9974);  classical 1.232 +/- 0.048 (R^2=0.9924)
+  t=2..10: quantum 1.548 +/- 0.043 (R^2=0.9947);  classical 1.124 +/- 0.064 (R^2=0.9780)
+  t=1..10: quantum 1.517 +/- 0.030 (R^2=0.9970);  classical 1.271 +/- 0.064 (R^2=0.9799)
+  t=2..15: quantum 1.233 +/- 0.100 (R^2=0.9267);  classical 0.862 +/- 0.082 (R^2=0.9023)
+
+Time-averaged quantum distribution (t=1..100): MSD 22.0026, participation ratio 61.49, P(start) 0.0343
+Classical stationary (uniform): MSD 24.3333, participation ratio 72.00, P(start) 0.0139
+
+Large-lattice diagnostic (48x24 torus, same rules, 40 steps):
+  t=2..10: quantum 1.797 +/- 0.044 (R^2=0.9958);  classical 1.471 +/- 0.010 (R^2=0.9997)
+  t=2..15: quantum 1.857 +/- 0.028 (R^2=0.9972);  classical 1.499 +/- 0.010 (R^2=0.9995)
+  t=2..20: quantum 1.881 +/- 0.020 (R^2=0.9980);  classical 1.520 +/- 0.009 (R^2=0.9994)
+  t= 5: quantum MSD    11.765, classical MSD    11.502, ratio 1.023
+  t=10: quantum MSD    44.965, classical MSD    32.943, ratio 1.365
+  t=15: quantum MSD   100.552, classical MSD    62.602, ratio 1.606
+  t=20: quantum MSD   171.432, classical MSD    99.693, ratio 1.720
+  t=30: quantum MSD   327.361, classical MSD   176.801, ratio 1.852
+  t=40: quantum MSD   458.091, classical MSD   197.545, ratio 2.319
+
+Coordinate variances (large lattice, signed displacements;
+classical partition variance is exactly (2/3)t by construction):
+  t=2..10: partition variance exponent: quantum 1.791 +/- 0.043 (R^2=0.9960), classical 1.000 +/- 0.000 (R^2=1.0000)
+           radius variance exponent:    quantum 1.759 +/- 0.054 (R^2=0.9934), classical 1.000 +/- 0.000 (R^2=1.0000)
+           max wrap-boundary mass in window: quantum 0.00e+00, classical 0.00e+00
+  t=2..12: partition variance exponent: quantum 1.825 +/- 0.036 (R^2=0.9964), classical 1.000 +/- 0.000 (R^2=1.0000)
+           radius variance exponent:    quantum 1.799 +/- 0.045 (R^2=0.9943), classical 1.000 +/- 0.000 (R^2=1.0000)
+           max wrap-boundary mass in window: quantum 7.39e-38, classical 1.88e-06
+  t=3..12: partition variance exponent: quantum 1.885 +/- 0.039 (R^2=0.9965), classical 1.000 +/- 0.000 (R^2=1.0000)
+           radius variance exponent:    quantum 1.870 +/- 0.051 (R^2=0.9941), classical 1.000 +/- 0.000 (R^2=1.0000)
+           max wrap-boundary mass in window: quantum 7.39e-38, classical 1.88e-06
+  t= 5: mean displacement (partition, radius): quantum (+1.667, +1.111), classical (-0.000, +1.667) [classical radius drift t/3 = 1.667]
+  t=10: mean displacement (partition, radius): quantum (+2.759, +2.414), classical (-0.000, +3.333) [classical radius drift t/3 = 3.333]
+  t=12: mean displacement (partition, radius): quantum (+3.279, +2.907), classical (+0.000, +4.000) [classical radius drift t/3 = 4.000]
+  classical partition variance check at t=12: 8.0000 vs (2/3)*12 = 8.0000
+
+Wrote spread-analysis.json

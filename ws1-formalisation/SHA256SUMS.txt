@@ -1,0 +1,6 @@
+# Q+ Candidate Formalisation v1 - SHA-256 hashes (SHA256SUMS.txt excluded: a file cannot contain its own hash)
+6e02fd93b9a43556277fbb1713dd6bc3e1a09b97fb5162db46d45d796d304a6f  symbol-register.md
+621e1ad9a88795c575e9255104c64462b5135b250f2709edec7d3ce63fb3857f  candidate-definitions.md
+2878185c8cb4bdae9a84291e62bc88b1747e0aef16c7394965f328cd7ef9000e  type-consistent-equation.md
+a8314e83c92ed8b022297abbdc5db7e50009169a1eaac9f8aa5bd1a61ebbe945  verification.py
+935323ae0d83ace6fe158ba7f09fdf9a5d397bad6262f951f1810549c8fdef27  verification-output.txt

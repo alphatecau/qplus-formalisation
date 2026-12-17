@@ -1,0 +1,33 @@
+Entropy analysis — Qplus-Quantum-Walk-Results-v1
+================================================================
+H(uniform over 72 states) = log2(72) = 6.169925 bits (Aegis Q43: approx 6.1699)
+
+ step   quantum (Fourier, sym)    classical
+    0                  -0.0000      -0.0000
+    1                  -0.0000       1.5850
+    2                   1.5850       2.5033
+    3                   2.5033       3.1238
+    5                   3.4320       3.9334
+   10                   4.6370       4.7998
+   20                   4.8149       5.1256
+   50                   4.9233       5.1698
+  100                   4.7578       5.1699
+
+Time-averaged quantum distribution: H = 6.0685 bits (uniform maximum 6.1699)
+
+The 2.34-bit figure (Aegis Q43):
+  H <= log2(n) for n outcomes. log2(5) = 2.321928 < 2.34, so at least six outcomes are required. log2(6) = 2.584963 >= 2.34, so six suffice.
+  Example 1 (six outcomes, embedded in 72 with zeros):
+    p = [0.355848, 0.225453, 0.161038, 0.115947, 0.077298, 0.064415]
+    H = 2.340000 bits
+  Example 2 (geometric over all 72 states, p_k ~ q^k):
+    q = 0.580719; largest probabilities [0.4193, 0.2435, 0.1414, 0.0821, 0.0477, 0.0277] ...
+    H = 2.340000 bits
+
+  Two structurally different distributions over the 72 states
+  share H = 2.34 bits; the value alone does not identify the
+  original distribution. The original probabilities remain
+  unrecovered (Class C): recovering them requires the original
+  calculation or its inputs from Russell.
+
+Wrote entropy-results.json

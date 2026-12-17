@@ -1,0 +1,35 @@
+test_decode_general_matrix (test_evaluate_candidate.EmbeddingTests.test_decode_general_matrix) ... ok
+test_embedding_shape_and_values (test_evaluate_candidate.EmbeddingTests.test_embedding_shape_and_values) ... ok
+test_invalid_matrices_rejected (test_evaluate_candidate.EmbeddingTests.test_invalid_matrices_rejected) ... ok
+test_round_trip (test_evaluate_candidate.EmbeddingTests.test_round_trip) ... ok
+test_full_evaluation (test_evaluate_candidate.EvaluateCandidateTests.test_full_evaluation) ... ok
+test_non_finite_inputs_rejected (test_evaluate_candidate.InvalidInputTests.test_non_finite_inputs_rejected) ... ok
+test_non_numeric_inputs_rejected (test_evaluate_candidate.InvalidInputTests.test_non_numeric_inputs_rejected) ... ok
+test_carry_forward_statuses_complete (test_evaluate_candidate.LayerTests.test_carry_forward_statuses_complete) ... ok
+test_complete_layer_and_next_layer (test_evaluate_candidate.LayerTests.test_complete_layer_and_next_layer) ... ok
+test_global_state_ids (test_evaluate_candidate.LayerTests.test_global_state_ids) ... ok
+test_incomplete_layer_not_complete (test_evaluate_candidate.LayerTests.test_incomplete_layer_not_complete) ... ok
+test_invalid_layer_inputs_rejected (test_evaluate_candidate.LayerTests.test_invalid_layer_inputs_rejected) ... ok
+test_layer_generation_counts_and_uniqueness (test_evaluate_candidate.LayerTests.test_layer_generation_counts_and_uniqueness) ... ok
+test_next_layer_rejected_when_incomplete (test_evaluate_candidate.LayerTests.test_next_layer_rejected_when_incomplete) ... ok
+test_candidate_consequence (test_evaluate_candidate.ResidualTests.test_candidate_consequence) ... ok
+test_equilibrium_example_from_aegis_reply (test_evaluate_candidate.ResidualTests.test_equilibrium_example_from_aegis_reply) ... ok
+test_invalid_sigma_values_rejected (test_evaluate_candidate.ResidualTests.test_invalid_sigma_values_rejected) ... ok
+test_negative_sigma (test_evaluate_candidate.ResidualTests.test_negative_sigma) ... ok
+test_non_equilibrium_case (test_evaluate_candidate.ResidualTests.test_non_equilibrium_case) ... ok
+test_non_integer_sigma_rejected (test_evaluate_candidate.ResidualTests.test_non_integer_sigma_rejected) ... ok
+test_tolerance (test_evaluate_candidate.ResidualTests.test_tolerance) ... ok
+test_123_sequence (test_evaluate_candidate.SequenceTests.test_123_sequence) ... ok
+test_369_sequence (test_evaluate_candidate.SequenceTests.test_369_sequence) ... ok
+test_invalid_n_rejected (test_evaluate_candidate.SequenceTests.test_invalid_n_rejected) ... ok
+test_equal_weights_average (test_evaluate_candidate.WeightedXTests.test_equal_weights_average) ... ok
+test_negative_weights_rejected (test_evaluate_candidate.WeightedXTests.test_negative_weights_rejected) ... ok
+test_single_nonzero_weight (test_evaluate_candidate.WeightedXTests.test_single_nonzero_weight) ... ok
+test_weighted_result (test_evaluate_candidate.WeightedXTests.test_weighted_result) ... ok
+test_zero_denominator_rejected (test_evaluate_candidate.WeightedXTests.test_zero_denominator_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.021s
+
+OK
+unittest exit: 0
