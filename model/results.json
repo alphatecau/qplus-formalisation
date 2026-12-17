@@ -1,0 +1,194 @@
+{
+  "seed": 20261218,
+  "T1_unitarity": {
+    "U_error": 3.8791685426290434e-14,
+    "max_prob_error_100_steps": 1.9984014443252818e-14
+  },
+  "checks": {
+    "T1 unitarity": {
+      "pass": true,
+      "detail": "||U^dagU-I||=3.88e-14, prob err=2.00e-14"
+    },
+    "T1 distance preservation (no classical chaos)": {
+      "pass": true,
+      "detail": "d0=0.206878 d50=0.206878"
+    },
+    "T2 doubling preserves sectors": {
+      "pass": true,
+      "detail": ""
+    },
+    "T2 doubling orbit of dr=1 never reaches 3-6-9": {
+      "pass": true,
+      "detail": ""
+    },
+    "T2 Gamma moves unit states into 3-6-9 sector": {
+      "pass": true,
+      "detail": "24 of 48 unit states map into S369"
+    },
+    "T2 <D,Gamma> has two 36-state orbits, each meeting both sectors": {
+      "pass": true,
+      "detail": ""
+    },
+    "T3 residual -> 0 geometrically (rate 1-eta)": {
+      "pass": true,
+      "detail": "R60=5.74e-07, ratio=0.7500 vs 0.75"
+    },
+    "T3 unattainable case: residual floor = |A+sigmaB|": {
+      "pass": true,
+      "detail": "R-> -3.000000"
+    },
+    "T3 walk-driven equilibrium (A+B=10 const, C*=sqrt10)": {
+      "pass": true,
+      "detail": "max|R| t>=20: 0.0475"
+    },
+    "T3 varying-drive tracking within derived bound": {
+      "pass": true,
+      "detail": "max|R|=1.1663 <= bound 15.7055, rms=0.4700"
+    },
+    "T4 bare-walk light cone: support within graph distance t": {
+      "pass": true,
+      "detail": "violations=0"
+    },
+    "T5 closed-model entropy NOT monotone (honest negative)": {
+      "pass": true,
+      "detail": "44 decreasing steps of 100"
+    },
+    "T5 dephased entropy monotone (arrow from decoherence)": {
+      "pass": true,
+      "detail": "S: 0.119 -> 7.526 bits"
+    },
+    "P1 ballistic vs diffusive (falsified if quantum exp <= 1.3)": {
+      "pass": true,
+      "detail": "quantum 1.825+/-0.036, classical 1.000"
+    },
+    "P2 coupling raises MSD at t=20 by >=20% (falsified below 1.2x)": {
+      "pass": true,
+      "detail": "ratio=1.290"
+    },
+    "diagram det(M)=0 for all x,y,z (spot: 4,2,5)": {
+      "pass": true,
+      "detail": ""
+    }
+  },
+  "T1_distance_preservation": {
+    "d0": 0.20687773881368862,
+    "d50": 0.20687773881368984
+  },
+  "T2_sectors": {
+    "gamma_unit_to_369": 24,
+    "group_orbit_sizes": [
+      36,
+      36
+    ]
+  },
+  "T3_equilibrium": {
+    "R0": 9.0,
+    "R60": 5.740481228144745e-07,
+    "asymptotic_ratio": 0.7500001976816801,
+    "predicted_ratio": 0.75
+  },
+  "T3_unattainable": {
+    "R_floor": -3.000000000000001,
+    "A_sigma_B": -3.0
+  },
+  "T3_walk_driven": {
+    "target_C": 3.1622776601683795,
+    "max_abs_residual_after_t20": 0.04751161079247623
+  },
+  "T3_varying_drive": {
+    "max_abs_residual_after_t20": 1.166259941556671,
+    "rms_residual_after_t20": 0.47000481902866686,
+    "tracking_bound_R": 15.705528682641043
+  },
+  "T4_lightcone": {
+    "bare_violations": 0,
+    "full_model_max_leak_beyond_speed2": 0.006920378247250339,
+    "full_model_leak_t10": 0.0
+  },
+  "T5_entropy": {
+    "quantum_H_t100": 5.891896787601196,
+    "classical_H_t100": 5.169924990643253,
+    "quantum_decrease_steps": 44,
+    "dephased_monotone": true,
+    "dephased_S0_S29": [
+      0.11921883536086536,
+      7.5255531589893625
+    ],
+    "H_max_72": 6.169925001442312
+  },
+  "P1_ballistic": {
+    "quantum_exponent_partition": 1.824881284237754,
+    "quantum_se_partition": 0.03649497740640467,
+    "quantum_exponent_radius": 1.7994560994181692,
+    "quantum_se_radius": 0.04532927784891287,
+    "classical_exponent": 1.0000000000000004,
+    "classical_se": 3.971829287762824e-16,
+    "window": [
+      2,
+      12
+    ]
+  },
+  "P2_coupling": {
+    "timeavg_delta_mass369": 0.015889785846740813,
+    "max_abs_delta_mass369": 0.2049254251270656,
+    "shuffled_mask_null_mean": -0.0010741917886057857,
+    "shuffled_mask_null_std": 0.008106633010926931,
+    "z_timeavg": 2.0926046130965656,
+    "msd_ratio_t20": 1.2897453791183735,
+    "entropy_delta_gamma": 0.9813556044201244,
+    "entropy_delta_random_coupling_mean": 1.032758393606849,
+    "entropy_delta_random_coupling_std": 0.003388987914726234
+  },
+  "P2_classical": {
+    "delta_mass369_t50": 0.0
+  },
+  "P3_prime": {
+    "return_prob_prime": 0.013849033302586296,
+    "return_prob_no_prime": 0.02792531787969297,
+    "delta": -0.014076284577106673,
+    "null_mean": 0.01254466200871404,
+    "null_std": 0.00600059152324448,
+    "prime_within_null_2sigma": true
+  },
+  "P4_spectral": {
+    "mean_gap_ratio": 0.6177719990961751,
+    "poisson": 0.3863,
+    "cue": 0.6027
+  },
+  "null_classical": {
+    "msd_ratio_peak": 1.7279794857902844,
+    "quantum_PR_of_timeavg_dist": 70.51859400490068,
+    "classical_PR_of_timeavg_dist": 70.16376383509869,
+    "quantum_timeavg_PR": 47.66210242238704,
+    "classical_timeavg_PR": 33.13230916548602,
+    "quantum_PR_t100": 50.89302692372644,
+    "classical_PR_t100": 35.999999461057264,
+    "return_prob_t100_quantum": 0.013849033302586296,
+    "return_prob_t100_classical": 0.027782512019883982
+  },
+  "walk_von_neumann": {
+    "S_t0": -3.2034265038149176e-16,
+    "S_t10": 1.477236543194005,
+    "S_t50": 1.5298498157215008,
+    "S_t100": 1.5666627087328127,
+    "S_max_log2_3": 1.584962500721156,
+    "timeavg": 1.5269407825783432
+  },
+  "equilibrium_sigma_minus": {
+    "coupling_on": {
+      "unattainable_step_fraction": 0.0,
+      "max_mass369": 0.4369618164195215
+    },
+    "coupling_off": {
+      "unattainable_step_fraction": 0.0,
+      "max_mass369": 0.47845145880114615
+    }
+  },
+  "diagram": {
+    "det_M": 0.0,
+    "D_S": 7.539344662916631,
+    "c_from_D": 2.7457867111115224,
+    "mean_graph_distance": 4.5,
+    "rms_graph_distance": 4.932882862316247
+  }
+}
